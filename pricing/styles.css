@@ -757,6 +757,19 @@ body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.16)!impor
 body:not(.theme-light) #login .partner-ic{background:rgba(157,151,255,.32)!important;border-color:rgba(157,151,255,.55)!important}
 body:not(.theme-light) #login .partner-ic i{color:#E9E6FF!important}
 
+/* cm-mm-fix + cm-price-nightfix (pricing) */
+#mobile-menu.mobile-menu-overlay{align-items:flex-start!important;justify-content:center!important;overflow-y:auto!important;padding:74px 18px 30px!important}
+#mobile-menu .mm-modal{max-width:400px!important;width:100%!important;gap:8px!important}
+#mobile-menu .mm-btn{padding:12px 18px!important;font-size:.99rem!important;border-radius:14px!important;justify-content:flex-start!important;text-align:left!important}
+#mobile-menu .mm-fs-toggle{justify-content:space-between!important}
+#mobile-menu .mm-sub .mm-btn{padding:10px 18px 10px 28px!important;font-size:.93rem!important}
+#mobile-menu .mm-btn-solid{justify-content:center!important;text-align:center!important}
+#mobile-menu .mm-btn-ghost{justify-content:center!important;text-align:center!important}
+#mobile-menu .mm-close{top:16px!important;right:16px!important;width:38px!important;height:38px!important;z-index:5}
+body:has(#mobile-menu.open) [id^="ultra-fast-widget-"]{display:none!important}
+.price-trial,.pc-tr{color:#F0C75E!important}
+body.theme-light .price-trial,body.theme-light .pc-tr{color:#B97E00!important}
+
 header .logo{margin-right:26px}
 header .nav-actions{margin-left:26px}
 header .nav{gap:20px}
